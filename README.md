@@ -3,8 +3,8 @@
 An unofficial native Windows port of *The Legend of Zelda: Skyward Sword HD* (Switch, version 1.0.0) with an online
 co-op mode. The game's code is recompiled to run natively on PC rather than inside an emulator.
 
-> **Status: in development. There is no release yet.** The port runs natively on PC; the co-op mode (more than one
-> Link in the same world, over the internet) is being built now. Releases will appear on the
+> **Status: in development. There is no release yet.** The project starts from an existing native port of the game;
+> the co-op mode (more than one Link in the same world, over the internet) is being built now. Releases will appear on the
 > [Releases page](https://github.com/synvdev/SkywardSwordCOOP-Releases/releases) when there is something to play.
 
 ## What you will need
