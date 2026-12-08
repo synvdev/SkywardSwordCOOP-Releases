@@ -37,11 +37,13 @@ already use a Switch emulator, its `prod.keys` is the same file.
 
 ## Which version do I have?
 
-The launcher checks your copy and tells you if it is not 1.0.0. If you only have the game with the 1.0.1 update
-installed, dump the **base game** entry (1.0.0); the update is a separate entry in nxdumptool.
+The launcher checks your copy during setup. If you have the 1.0.1 update installed, dump the **base game** entry
+(1.0.0); the update is a separate entry in nxdumptool.
 
 ## Troubleshooting
 
-- **"This dump is encrypted"**: you chose a normal `.nsp`/`.xci` without keys. Use Option 1, or add your `prod.keys`.
-- **"Wrong version"**: you dumped the update or a different region's build. Dump the base game (1.0.0).
-- **Missing files**: make sure the folder holds both `exefs` and `romfs`, with these exact names.
+- **The launcher asks for keys, or cannot open your `.nsp`/`.xci`**: it is a normal (encrypted) dump. Use Option 1, or
+  add your `prod.keys` (Option 2).
+- **The launcher says the version or the game does not match**: you dumped the update or another build. Dump the base
+  game (1.0.0).
+- **Files are missing**: make sure the folder holds both `exefs` and `romfs`, with exactly these names.
