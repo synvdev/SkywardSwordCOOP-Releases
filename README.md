@@ -46,8 +46,10 @@ Hard needs: Windows 10/11 64-bit, AVX2 + FMA + BMI2 (the program says so and sto
 
 ## Status
 
-Version 1.0.0 is tested up to the first boss. Later parts of the game are not tested. The first boss is fought
-together, the later ones are each player's own fight.
+Version 1.0.1 shares the bosses: when one player beats a boss, he is beaten for everyone (Tentalus and Demise stay each
+player's own fight). You also see your friends' items in their hands, the beetle and bombs they throw, and their Skyward
+Strike's beam; that is only a look and never hits anything in your game. The game is tested by people up to the first boss;
+the later bosses and the items were played by test programs. See the release notes on the Releases page.
 
 ## Credits
 
