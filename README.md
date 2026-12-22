@@ -46,10 +46,10 @@ Hard needs: Windows 10/11 64-bit, AVX2 + FMA + BMI2 (the program says so and sto
 
 ## Status
 
-Version 1.0.1 shares the bosses: when one player beats a boss, he is beaten for everyone (Tentalus and Demise stay each
-player's own fight). You also see your friends' items in their hands, the beetle and bombs they throw, and their Skyward
-Strike's beam; that is only a look and never hits anything in your game. The game is tested by people up to the first boss;
-the later bosses and the items were played by test programs. See the release notes on the Releases page.
+Version 1.0.2 shows your friends on the map, with their own swords, shields and faces, and repairs five places after Skyview
+Temple where a player could get stuck for good. Bosses are shared: when one player beats a boss, he is beaten for everyone
+(Tentalus and Demise stay each player's own fight). The game is tested by people up to the first boss; everything later was
+played by test programs. See the release notes on the Releases page.
 
 ## Credits
 
